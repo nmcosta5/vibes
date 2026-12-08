@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { ArrowRight, ArrowUpRight, Check, ChevronDown, Cpu, Gamepad2, HardDrive, Heart, Menu, Minus, Monitor, Mouse, PackageCheck, Plus, Search, ShoppingBag, SlidersHorizontal, Sparkles, Star, X, Zap } from 'lucide-react';
 
