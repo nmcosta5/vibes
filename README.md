@@ -19,9 +19,9 @@ Sources:
 - [Amazon Best Sellers — Computer Accessories & Peripherals](https://parseshelf.com/best-sellers/pc/172456-computer-accessories-and-peripherals/)
 - [Amazon Best Sellers — Computer Components](https://parseshelf.com/best-sellers/pc/193870011-computer-components/)
 
-This project does not call Amazon APIs and does not bypass Amazon anti-bot controls or access restrictions. Prices, ratings and review counts are historical observations, **not live values**. Listings can change or become unavailable; shoppers should confirm the current offer, seller, specifications and stock on Amazon.
+No Amazon API is used. The project does not bypass Amazon anti-bot controls or access restrictions. Prices, ratings and review counts are historical observations, **not live values**. Listings can change or become unavailable; shoppers should confirm the current offer, seller, specifications and stock on Amazon.
 
-Product photography is illustrative Unsplash imagery, not official Amazon product photography.
+Where available, catalog cards use product image URLs surfaced by the public listing index. Hero and editorial imagery is illustrative.
 
 ## Features
 
