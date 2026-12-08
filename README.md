@@ -1,34 +1,37 @@
-# Vibes — Curated shopping storefront
+# Vibes Tech
 
-A responsive React + Vite storefront concept with product discovery, search, category filters, sorting, quick views, saved items, and a local shopping bag.
+A React + Vite tech storefront focused on PC hardware, gaming peripherals, storage, networking and desk accessories.
 
 ## Run locally
 
-```bash
+\`\`\`bash
 npm install
 npm run dev
-```
+\`\`\`
 
-Build for production:
+Production build: \`npm run build\`.
 
-```bash
-npm run build
-npm run preview
-```
+## Product data — API-free collection
 
-## Product data and Amazon links
+The catalog is a dated static snapshot assembled from publicly viewable Amazon best-seller listing data indexed by ParseShelf on **8 December 2026**. Product titles, ASINs, observed prices, ratings and review counts are stored in \`src/App.jsx\`. Product cards link directly to Amazon detail pages using the collected ASINs.
 
-The initial catalog is a curated presentation layer. Product names are used to create Amazon search links so shoppers can verify the exact listing, current price, seller, specifications, and availability on Amazon.
+Sources:
+- [Amazon Best Sellers — Computer Accessories & Peripherals](https://parseshelf.com/best-sellers/pc/172456-computer-accessories-and-peripherals/)
+- [Amazon Best Sellers — Computer Components](https://parseshelf.com/best-sellers/pc/193870011-computer-components/)
 
-**Live Amazon catalog data is not enabled by default.** As of December 2026, Amazon's Product Advertising API 5.0 has been deprecated in favor of the Creators API. Live catalog data requires an eligible Amazon Associates account, marketplace access, and server-side API credentials. Do not expose API secrets in browser code.
+This project does not call Amazon APIs and does not bypass Amazon anti-bot controls or access restrictions. Prices, ratings and review counts are historical observations, **not live values**. Listings can change or become unavailable; shoppers should confirm the current offer, seller, specifications and stock on Amazon.
 
-Official documentation: https://affiliate-program.amazon.com/creatorsapi/docs/
+Product photography is illustrative Unsplash imagery, not official Amazon product photography.
 
-Product photography currently uses illustrative Unsplash imagery; it is not represented as Amazon product photography. Replace these with approved catalog image URLs when Creators API access is configured.
+## Features
 
-## Notes
+- Tech-only catalog: Gaming, Accessories, Storage, Networking and PC Setup
+- Search by product, brand, category and specifications
+- Sort by price, rating and review count
+- Product detail modal with listing snapshot and direct Amazon link
+- Persistent shortlist and saved products using localStorage
+- Responsive desktop, tablet and mobile layout
 
-- The shopping bag and saved list are front-end interaction demos and are not persisted or connected to checkout.
-- Product prices are intentionally fetched/confirmed on Amazon rather than invented.
-- Newsletter form is a UI demo and does not submit to a mailing-list provider.
-- Amazon is an external destination; Vibes is not affiliated with or endorsed by Amazon.
+## Scope
+
+Vibes is a product discovery front end. The shortlist is not a checkout cart and Vibes does not process payments. There is no live inventory sync, affiliate attribution or backend.
